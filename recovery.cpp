@@ -184,7 +184,7 @@ bool ask_to_continue_unverified(Device* device) {
 
 bool ask_to_continue_downgrade(Device* device) {
   device->GetUI()->SetProgressType(RecoveryUI::EMPTY);
-  return yes_no(device, "This package will downgrade your system", "Install anyway?");
+  return yes_no(device, "This package will downgrade your system, which may cause data loss", "Install anyway?");
 }
 
 static bool ask_to_wipe_data(Device* device) {
